@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE Chatbot - RVITM</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="nav-brand">
+            <div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyawIRbc2YMupSsJT8UqUJmMJD4M4kWJ5CGg&s" width="50" height="50" style="border-radius: 50%;" alt="Logo">
+            </div>
+            RVITM CSE Chatbot
+        </div>
+        {% if session.username %}
+        <div class="nav-items">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#team" class="nav-link">Team</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </div>
+        {% endif %}
+    </nav>
+    
+    {% block content %}
+    {% endblock %}
+
+    {% if session.username %}
+    <div class="floating-chat-icon" id="floating-chat-icon">
+        <div class="chatbot-icon"></div>
+    </div>
+
+    <div class="chat-popup" id="chat-popup">
+        <div class="chat-popup-header">
+            <div class="chat-popup-title">
+                <div class="chatbot-icon"></div>
+                <span>RVITM CSE Chatbot</span>
+            </div>
+            <button class="minimize-btn" onclick="toggleChat()">−</button>
+        </div>
+        <div class="chat-popup-content">
+            <div class="chat-messages" id="chat-messages">
+                <div class="bot-message-container">
+                    <div class="chatbot-icon"></div>
+                    <div class="message bot">
+                        Hello! I'm the RVITM CSE Chatbot. How can I help you today?
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Type your message...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+    
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script>
+        // Add smooth scrolling to navigation links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href').split('#')[1];
+                if (targetId) {
+                    e.preventDefault();
+                    document.getElementById(targetId).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html> 

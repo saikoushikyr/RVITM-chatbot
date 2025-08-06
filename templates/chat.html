@@ -1,0 +1,255 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div id="home">
+    <div class="main-content">
+        <h1>Welcome to RVITM CSE Chatbot</h1>
+        
+    </div>
+
+    <div class="college-section">
+        <div class="college-image">
+            <img src="https://www.iesonline.co.in/colleges-image/rv-institute-of-technology-and-management.jpg" alt="RVITM College">
+            <div class="overlay">
+                <h2>RVITM Campus</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="about">
+    <!-- About CSE Chatbot Box -->
+    <div class="chatbot-description" style="max-width: 1000px; margin: 0 auto 2rem; padding: 2rem; background-color: var(--card-bg); border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <h2 class="chatbot-title" style="text-align: center; margin-bottom: 1.5rem;">About RVITM CSE Chatbot</h2>
+        <div class="chatbot-intro">
+            <p style="line-height: 1.6; margin-bottom: 2rem;">The CSE Chat of RVITM is likely an AI-powered chatbot designed to assist students, faculty, and staff within the Computer Science Engineering (CSE) department of RVITM (Rashtreeya Vidhyalaya Institute of Technology and Management or a similar institution). Its main purpose is to provide quick access to essential information, such as course schedules, faculty details, and departmental events. The chatbot could also serve as a help desk, answering frequently asked questions about curriculum, assignments, exam schedules, and providing support for technical or administrative queries. Additionally, it might assist in career guidance by providing information on internships and job opportunities in the field of computer science. By leveraging Natural Language Processing (NLP) and artificial intelligence (AI), the chatbot offers efficient, 24/7 support, helping students navigate academic and administrative tasks more easily. Furthermore, it could integrate with the institution's website or mobile app, ensuring accessibility and facilitating communication between students, faculty, and staff.</p>
+        </div>
+        <div class="features-list">
+            <ul style="list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><span class="feature-icon">📚</span><span class="feature-text">Course information and curriculum</span></li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><span class="feature-icon">👨‍🏫</span><span class="feature-text">Faculty details and office hours</span></li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><span class="feature-icon">🎯</span><span class="feature-text">Department events and activities</span></li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><span class="feature-icon">📋</span><span class="feature-text">Academic procedures and guidelines</span></li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><span class="feature-icon">🏛️</span><span class="feature-text">Campus facilities and resources</span></li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+<!-- College Leadership Box -->
+<div class="leadership-info" style="max-width: 800px; margin: 0 auto; padding: 2rem; background-color: var(--card-bg); border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+    <h3 style="text-align: center; margin-bottom: 2rem;">College Leadership</h3>
+    <div class="leadership-cards" style="display: flex; flex-direction: row; justify-content: space-around; gap: 2rem;">
+        <div class="leader-card" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+            <div class="leader-image" style="flex: 0 0 150px;">
+                <img src="../static/img/30274278793.jpg" alt="Principal" style="width: 100%; height: auto; border-radius: 8px;">
+            </div>
+            <div class="leader-details">
+                <h4>Dr.Nagashettappa Biradar</h4>
+                <p class="leader-title">Principal, RVITM</p>
+                <p class="leader-description">
+                    Ph.D. in E&C  Engineering with over 30 years of academic and research experience. 
+                    Committed to excellence in technical education and research.
+                </p>
+            </div>
+        </div>
+
+        <div class="leader-card" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+            <div class="leader-image" style="flex: 0 0 150px;">
+                <img src="/static/img/hod.png" alt="HOD CSE" style="width: 100%; height: auto; border-radius: 8px;">
+            </div>
+            <div class="leader-details">
+                <h4 style="text-align: center;"><b>Dr. Malini M Patil</b></h4>
+                <p class="leader-title" style="text-align: center;">Head of Department, CSE</p>
+                <p class="leader-description">
+                    Ph.D. in Computer Science with expertise in Data Mining and Machine Learning.
+                    Leading the CSE department with focus on innovation and industry-relevant education.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="team">
+    <div class="team-section">
+        <h2 style="text-align: center;">Development Team</h2>
+        <div class="leadership-cards" style="display: flex; flex-direction: row; justify-content: space-between; gap: 1rem; flex-wrap: nowrap; overflow-x: auto; padding: 1rem;">
+            <div class="leader-card" style="flex: 0 0 auto; width: 300px; display: flex; flex-direction: row; align-items: center; gap: 1rem;">
+                <div class="leader-image" style="flex: 0 0 100px;">
+                    <img src="/static/img/siddu.jpg" alt="Siddraju T" style="width: 100%; height: auto; border-radius: 8px;">
+                </div>
+                <div class="leader-details">
+                    <h4>Siddraju T</h4>
+                    <p class="leader-title">USN: 1RF23CS408</p>
+                    <p class="leader-description">Student Developer</p>
+                </div>
+            </div>
+
+            <div class="leader-card" style="flex: 0 0 auto; width: 300px; display: flex; flex-direction: row; align-items: center; gap: 1rem;">
+                <div class="leader-image" style="flex: 0 0 100px;">
+                    <img src="/static/img/koushik.jpg" alt="Sai Koushik YR" style="width: 100%; height: 100%; border-radius: 8px;">
+                </div>
+                <div class="leader-details">
+                    <h4>Sai Koushik YR</h4>
+                    <p class="leader-title">USN: 1RF23CS405</p>
+                    <p class="leader-description">Student Developer</p>
+                </div>
+            </div>
+
+            <div class="leader-card" style="flex: 0 0 auto; width: 300px; display: flex; flex-direction: row; align-items: center; gap: 1rem;">
+                <div class="leader-image" style="flex: 0 0 100px;">
+                    <img src="/static/img/shreya.jpg"Shreya" style="width: 100%; height: auto; border-radius: 8px;">
+                </div>
+                <div class="leader-details">
+                    <h4>Shreya</h4>
+                    <p class="leader-title">USN: 1RF22CS105</p>
+                    <p class="leader-description">Student Developer</p>
+                </div>
+            </div>
+
+            <div class="leader-card" style="flex: 0 0 auto; width: 300px; display: flex; flex-direction: row; align-items: center; gap: 1rem;">
+                <div class="leader-image" style="flex: 0 0 100px;">
+                    <img src="/static/img/sanjana.jpg" alt="Sanjana P" style="width: 100%; height: auto; border-radius: 8px;">
+                </div>
+                <div class="leader-details">
+                    <h4>Sanjana P</h4>
+                    <p class="leader-title">USN: 1RF23CS406</p>
+                    <p class="leader-description">Student Developer</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div>
+    <div class="slider-section">
+        <h2 style="text-align: center;">Campus Gallery</h2>
+        <div class="slider-container" style="position: relative; max-width: 1000px; margin: 2rem auto; overflow: hidden;">
+            <div class="slider" style="display: flex; transition: transform 0.5s ease-in-out;">
+                <div class="slide" style="min-width: 100%; height: 500px;">
+                    <img src="../static/img/01.jpg" alt="Campus Image 1" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="slide" style="min-width: 100%; height: 500px;">
+                    <img src="../static/img/02.jpg" alt="Campus Image 2" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="slide" style="min-width: 100%; height: 500px;">
+                    <img src="../static/img/03.jpg" alt="Campus Image 3" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="slide" style="min-width: 100%; height: 500px;">
+                    <img src="../static/img/04.jpg" alt="Campus Image 4" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="slide" style="min-width: 100%; height: 500px;">
+                    <img src="../static/img/05.jpg" alt="Campus Image 5" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+            
+            <!-- <button onclick="moveSlide(-1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; padding: 1rem; cursor: pointer; border-radius: 50%;">❮</button>
+            <button onclick="moveSlide(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; padding: 1rem; cursor: pointer; border-radius: 50%;">❯</button> -->
+            
+            <div class="dots" style="text-align: center; padding: 1rem;">
+                <span class="dot active" onclick="currentSlide(1)" style="height: 12px; width: 12px; margin: 0 4px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer;"></span>
+                <span class="dot" onclick="currentSlide(2)" style="height: 12px; width: 12px; margin: 0 4px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer;"></span>
+                <span class="dot" onclick="currentSlide(3)" style="height: 12px; width: 12px; margin: 0 4px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer;"></span>
+                <span class="dot" onclick="currentSlide(4)" style="height: 12px; width: 12px; margin: 0 4px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer;"></span>
+                <span class="dot" onclick="currentSlide(5)" style="height: 12px; width: 12px; margin: 0 4px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer;"></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function moveSlide(n) {
+    showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+    showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+    const slides = document.getElementsByClassName("slide");
+    const dots = document.getElementsByClassName("dot");
+    
+    if (n > slides.length) {slideIndex = 1}
+    if (n < 1) {slideIndex = slides.length}
+    
+    const slider = document.querySelector('.slider');
+    slider.style.transform = `translateX(-${(slideIndex - 1) * 100}%)`;
+    
+    for (let i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+    }
+    
+    dots[slideIndex-1].className += " active";
+}
+
+// Auto slide every 5 seconds
+setInterval(() => {
+    moveSlide(1);
+}, 5000);
+</script>
+</div>
+
+<div id="contact">
+    <div class="contact-section">
+        <h2 style="text-align: center;">Contact Us</h2>
+        <div class="contact-cards">
+            <!-- Map Card -->
+            <div class="contact-card map-card">
+                <h3>Our Location</h3>
+                <div class="address">
+                    <p><strong>RV Institute of Technology and Management</strong></p>
+                    <p>JP Nagar 8th Phase, Bangalore - 560076</p>
+                    <p>Karnataka, India</p>
+                    <p><i class="fas fa-phone"></i> +91-80-2861 2445/46</p>
+                    <p><i class="fas fa-envelope"></i> principal@rvitm.edu.in</p>
+                </div>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.4937340895837!2d77.57744661482173!3d12.871927990926392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae6c96c7b1417f%3A0x4b5f4f2fe1302d59!2sRV%20Institute%20of%20Technology%20and%20Management!5e0!3m2!1sen!2sin!4v1647940434286!5m2!1sen!2sin"
+                        width="100%" 
+                        height="300" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Contact Form Card -->
+            <div class="contact-card form-card">
+                <h3>Send us a Message</h3>
+                <form action="{{ url_for('submit_contact') }}" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %} 
